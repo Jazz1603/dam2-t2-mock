@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Montaña",
+    "image": "https://picsum.photos/id/10/300/300"
+  },
+  {
+    "name": "Bosque",
+    "image": "https://picsum.photos/id/20/300/300"
+  },
+  {
+    "name": "Lago",
+    "image": "https://picsum.photos/id/30/300/300"
+  },
+  {
+    "name": "Ciudad",
+    "image": "https://picsum.photos/id/40/300/300"
+  },
+  {
+    "name": "Playa",
+    "image": "https://picsum.photos/id/50/300/300"
+  },
+  {
+    "name": "Desierto",
+    "image": "https://picsum.photos/id/60/300/300"
+  }
+]
