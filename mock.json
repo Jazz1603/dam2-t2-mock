@@ -1,26 +1,26 @@
 [
   {
-    "name": "Montaña",
+    "name": "Mirador y bosques",
     "image": "https://picsum.photos/id/10/300/300"
   },
   {
-    "name": "Bosque",
+    "name": "Escritorio de trabajo",
     "image": "https://picsum.photos/id/20/300/300"
   },
   {
-    "name": "Lago",
+    "name": "Taza en mesa",
     "image": "https://picsum.photos/id/30/300/300"
   },
   {
-    "name": "Ciudad",
+    "name": "Primer plano animal",
     "image": "https://picsum.photos/id/40/300/300"
   },
   {
-    "name": "Playa",
+    "name": "Costa y ave",
     "image": "https://picsum.photos/id/50/300/300"
   },
   {
-    "name": "Desierto",
+    "name": "Setup de escritorio",
     "image": "https://picsum.photos/id/60/300/300"
   }
 ]
